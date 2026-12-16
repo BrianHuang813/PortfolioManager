@@ -3,8 +3,8 @@
   "universe_size": 6192,
   "processed_tickers": 6183,
   "failed_tickers": 9,
-  "fetch_failed_tickers": 6,
-  "stale_tickers": 3,
+  "fetch_failed_tickers": 1,
+  "stale_tickers": 8,
   "annual_rs_valid_count": 5486,
   "utility_active": true,
   "utility_window": 48,
@@ -13,5 +13,5 @@
   "utility_screen_pass_count": 116,
   "emerging_leader_count": 121,
   "data_quality_warnings": 798,
-  "calculation_seconds": 11.899
+  "calculation_seconds": 17.064
 }
