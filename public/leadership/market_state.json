@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "benchmark": "SPY",
-  "close": 697.4299926757812,
+  "close": 696.1500244140625,
   "high_200d": 779.0900268554688,
-  "days_since_200d_high": 48,
-  "drawdown_from_200d_high": -0.10481463164055682,
-  "ma50": 747.474794921875,
-  "ma200": 733.3246334838867,
+  "days_since_200d_high": 50,
+  "drawdown_from_200d_high": -0.10645753325346141,
+  "ma50": 744.0907946777344,
+  "ma200": 733.4676458740234,
   "utility_active": true,
-  "utility_window": 48,
+  "utility_window": 50,
   "state": "CORRECTION"
 }
